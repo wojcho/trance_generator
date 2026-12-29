@@ -1,0 +1,2139 @@
+{
+  "format": "wave-project",
+  "project": {
+    "automations": [],
+    "bpm": 140.0,
+    "channels": [
+      {
+        "color": "#4f8ef7",
+        "func": {
+          "arp": {
+            "gate": 0.5,
+            "mode": 0,
+            "range": 1,
+            "rate": 6
+          },
+          "echo": {
+            "fade": 0.5,
+            "on": false,
+            "rate": 5,
+            "times": 3
+          },
+          "glide": 0.0,
+          "keyHi": 127,
+          "keyLo": 0,
+          "mono": false,
+          "swing": 0.0
+        },
+        "id": 1116,
+        "insert": 1,
+        "kind": "sample",
+        "mute": false,
+        "name": "kick",
+        "pan": 0.0,
+        "root": 60,
+        "sampler": {
+          "attack": 0.0,
+          "attackTension": 0.0,
+          "cut": 0,
+          "cutoff": 20000.0,
+          "decay": 0.0,
+          "decayTension": 0.0,
+          "delay": 0.0,
+          "end": 1.0,
+          "env": false,
+          "fadeInMs": 0.0,
+          "fadeOutMs": 0.0,
+          "filterEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "filterLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "filterType": 0,
+          "fine": 0.0,
+          "hold": 0.0,
+          "keepPitch": false,
+          "length": 0.0,
+          "loopEnd": 1.0,
+          "loopMode": 0,
+          "loopStart": 0.0,
+          "loopXfadeMs": 0.0,
+          "norm": false,
+          "panEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "panLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "pitchEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "pitchLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "polarity": false,
+          "release": 20.0,
+          "releaseTension": 0.0,
+          "res": 0.0,
+          "reverse": false,
+          "semi": 0,
+          "start": 0.0,
+          "sustain": 1.0,
+          "swapStereo": false,
+          "volLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          }
+        },
+        "solo": false,
+        "source": 1125,
+        "vol": 0.7936999797821045
+      },
+      {
+        "color": "#4f8ef7",
+        "func": {
+          "arp": {
+            "gate": 0.5,
+            "mode": 0,
+            "range": 1,
+            "rate": 6
+          },
+          "echo": {
+            "fade": 0.5,
+            "on": false,
+            "rate": 5,
+            "times": 3
+          },
+          "glide": 0.0,
+          "keyHi": 127,
+          "keyLo": 0,
+          "mono": false,
+          "swing": 0.0
+        },
+        "id": 1124,
+        "insert": 2,
+        "kind": "sample",
+        "mute": false,
+        "name": "clap",
+        "pan": 0.0,
+        "root": 60,
+        "sampler": {
+          "attack": 0.0,
+          "attackTension": 0.0,
+          "cut": 0,
+          "cutoff": 20000.0,
+          "decay": 0.0,
+          "decayTension": 0.0,
+          "delay": 0.0,
+          "end": 1.0,
+          "env": false,
+          "fadeInMs": 0.0,
+          "fadeOutMs": 0.0,
+          "filterEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "filterLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "filterType": 0,
+          "fine": 0.0,
+          "hold": 0.0,
+          "keepPitch": false,
+          "length": 0.0,
+          "loopEnd": 1.0,
+          "loopMode": 0,
+          "loopStart": 0.0,
+          "loopXfadeMs": 0.0,
+          "norm": false,
+          "panEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "panLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "pitchEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "pitchLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "polarity": false,
+          "release": 20.0,
+          "releaseTension": 0.0,
+          "res": 0.0,
+          "reverse": false,
+          "semi": 0,
+          "start": 0.0,
+          "sustain": 1.0,
+          "swapStereo": false,
+          "volLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          }
+        },
+        "solo": false,
+        "source": 1121,
+        "vol": 0.7936999797821045
+      },
+      {
+        "color": "#4f8ef7",
+        "func": {
+          "arp": {
+            "gate": 0.5,
+            "mode": 0,
+            "range": 1,
+            "rate": 6
+          },
+          "echo": {
+            "fade": 0.5,
+            "on": false,
+            "rate": 5,
+            "times": 3
+          },
+          "glide": 0.0,
+          "keyHi": 127,
+          "keyLo": 0,
+          "mono": false,
+          "swing": 0.0
+        },
+        "id": 1117,
+        "insert": 3,
+        "kind": "sample",
+        "mute": false,
+        "name": "open_hh",
+        "pan": 0.0,
+        "root": 60,
+        "sampler": {
+          "attack": 0.0,
+          "attackTension": 0.0,
+          "cut": 0,
+          "cutoff": 20000.0,
+          "decay": 0.0,
+          "decayTension": 0.0,
+          "delay": 0.0,
+          "end": 1.0,
+          "env": false,
+          "fadeInMs": 0.0,
+          "fadeOutMs": 0.0,
+          "filterEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "filterLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "filterType": 0,
+          "fine": 0.0,
+          "hold": 0.0,
+          "keepPitch": false,
+          "length": 0.0,
+          "loopEnd": 1.0,
+          "loopMode": 0,
+          "loopStart": 0.0,
+          "loopXfadeMs": 0.0,
+          "norm": false,
+          "panEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "panLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "pitchEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "pitchLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "polarity": false,
+          "release": 20.0,
+          "releaseTension": 0.0,
+          "res": 0.0,
+          "reverse": false,
+          "semi": 0,
+          "start": 0.0,
+          "sustain": 1.0,
+          "swapStereo": false,
+          "volLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          }
+        },
+        "solo": false,
+        "source": 1122,
+        "vol": 0.7936999797821045
+      },
+      {
+        "color": "#4f8ef7",
+        "func": {
+          "arp": {
+            "gate": 0.5,
+            "mode": 0,
+            "range": 1,
+            "rate": 6
+          },
+          "echo": {
+            "fade": 0.5,
+            "on": false,
+            "rate": 5,
+            "times": 3
+          },
+          "glide": 0.0,
+          "keyHi": 127,
+          "keyLo": 0,
+          "mono": false,
+          "swing": 0.0
+        },
+        "id": 1118,
+        "insert": 4,
+        "kind": "sample",
+        "mute": false,
+        "name": "closed_hh",
+        "pan": 0.0,
+        "root": 60,
+        "sampler": {
+          "attack": 0.0,
+          "attackTension": 0.0,
+          "cut": 0,
+          "cutoff": 20000.0,
+          "decay": 0.0,
+          "decayTension": 0.0,
+          "delay": 0.0,
+          "end": 1.0,
+          "env": false,
+          "fadeInMs": 0.0,
+          "fadeOutMs": 0.0,
+          "filterEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "filterLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "filterType": 0,
+          "fine": 0.0,
+          "hold": 0.0,
+          "keepPitch": false,
+          "length": 0.0,
+          "loopEnd": 1.0,
+          "loopMode": 0,
+          "loopStart": 0.0,
+          "loopXfadeMs": 0.0,
+          "norm": false,
+          "panEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "panLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "pitchEnv": {
+            "amount": 0.5,
+            "attack": 0.0,
+            "decay": 300.0,
+            "hold": 0.0,
+            "on": false,
+            "release": 100.0,
+            "sustain": 0.0
+          },
+          "pitchLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          },
+          "polarity": false,
+          "release": 20.0,
+          "releaseTension": 0.0,
+          "res": 0.0,
+          "reverse": false,
+          "semi": 0,
+          "start": 0.0,
+          "sustain": 1.0,
+          "swapStereo": false,
+          "volLfo": {
+            "amount": 0.5,
+            "delayMs": 0.0,
+            "on": false,
+            "rate": 4,
+            "shape": 0
+          }
+        },
+        "solo": false,
+        "source": 1123,
+        "vol": 0.7936999797821045
+      },
+      {
+        "color": "#c77ddb",
+        "func": {
+          "arp": {
+            "gate": 0.5,
+            "mode": 0,
+            "range": 1,
+            "rate": 6
+          },
+          "echo": {
+            "fade": 0.5,
+            "on": false,
+            "rate": 5,
+            "times": 3
+          },
+          "glide": 0.0,
+          "keyHi": 127,
+          "keyLo": 0,
+          "mono": false,
+          "swing": 0.0
+        },
+        "id": 1076,
+        "insert": 5,
+        "kind": "plugin",
+        "mute": false,
+        "name": "bass",
+        "pan": 0.0,
+        "plugin": {
+          "cid": "ABCDEF019182FAEB486C636E486C6331",
+          "format": "vst3",
+          "name": "Halcyon",
+          "path": "/usr/lib/Synkopa/plugins/Halcyon.vst3",
+          "state": "V0FWRS1WU1QzLVNUQVRFMdoyAAAAAAAAVkMyIZUyAAA8P3htbCB2ZXJzaW9uPSIxLjAiIGVuY29kaW5nPSJVVEYtOCI/PiA8SEFMQ1lPTiBwcmVzZXROYW1lPSJSaXNpbmcgTW9uc3RlciI+PFBBUkFNIGlkPSJhbmFsb2ciIHZhbHVlPSIwLjIwMDAwMDAwMjk4MDIzMjIiLz48UEFSQU0gaWQ9ImFycF9hMSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExMCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExMSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExMiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExMyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExNCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExNSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExNiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2EyIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9hNCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2E1IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTYiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9hNyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2E4IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTkiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9nYXRlIiB2YWx1ZT0iMC42MDAwMDAwMjM4NDE4NTc5Ii8+PFBBUkFNIGlkPSJhcnBfbGF0Y2giIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfb2N0IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9yYXRlIiB2YWx1ZT0iMTMuMCIvPjxQQVJBTSBpZD0iYXJwX3MxIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczEwIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczExIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczEyIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczEzIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczE0IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczE1IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczE2IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczIiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3M0IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczUiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zNiIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3M3IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zOSIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3N0ZXBzIiB2YWx1ZT0iMTYuMCIvPjxQQVJBTSBpZD0iYXJwX3N3aW5nIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJiZW5kX3JhbmdlIiB2YWx1ZT0iMi4wIi8+PFBBUkFNIGlkPSJjaG9fZGVwdGgiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImNob19taXgiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImNob19tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJjaG9fb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImNob19yYXRlIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJjaG9fd2lkdGgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImNvbXBfYXR0YWNrIiB2YWx1ZT0iNS4wMDAwMDA5NTM2NzQzMTYiLz48UEFSQU0gaWQ9ImNvbXBfZ2FpbiIgdmFsdWU9IjQuMCIvPjxQQVJBTSBpZD0iY29tcF9taXgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImNvbXBfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImNvbXBfcmF0aW8iIHZhbHVlPSI0LjAiLz48UEFSQU0gaWQ9ImNvbXBfcmVsZWFzZSIgdmFsdWU9IjExOS45OTk5OTIzNzA2MDU1Ii8+PFBBUkFNIGlkPSJjb21wX3RocmVzaCIgdmFsdWU9Ii0xOC4wIi8+PFBBUkFNIGlkPSJkaXN0X2RyaXZlIiB2YWx1ZT0iOS4wIi8+PFBBUkFNIGlkPSJkaXN0X21peCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iZGlzdF9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZGlzdF90b25lIiB2YWx1ZT0iMTIwMDAuMCIvPjxQQVJBTSBpZD0iZGlzdF90eXBlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJkbHlfZGl2IiB2YWx1ZT0iOS4wIi8+PFBBUkFNIGlkPSJkbHlfZmIiIHZhbHVlPSIwLjQwMDAwMDAwNTk2MDQ2NDUiLz48UEFSQU0gaWQ9ImRseV9oaWdoY3V0IiB2YWx1ZT0iNTk5OS45OTk1MTE3MTg3NSIvPjxQQVJBTSBpZD0iZGx5X2xvd2N1dCIgdmFsdWU9IjE1MC4wMDAwNDU3NzYzNjcyIi8+PFBBUkFNIGlkPSJkbHlfbWl4IiB2YWx1ZT0iMC4yNSIvPjxQQVJBTSBpZD0iZGx5X29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJkbHlfcGluZyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iZGx5X3N5bmMiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImRseV90aW1lIiB2YWx1ZT0iMzc1LjAwMDA2MTAzNTE1NjIiLz48UEFSQU0gaWQ9ImVudjFfYSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZW52MV9hY3VydmUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVudjFfZCIgdmFsdWU9IjMzNy42MDM1NDYxNDI1NzgxIi8+PFBBUkFNIGlkPSJlbnYxX2RjdXJ2ZSIgdmFsdWU9IjAuNSIvPjxQQVJBTSBpZD0iZW52MV9yIiB2YWx1ZT0iMTIwLjAwMDAzMDUxNzU3ODEiLz48UEFSQU0gaWQ9ImVudjFfcyIgdmFsdWU9IjAuMDU0OTEzOTc1Mjk4NDA0NjkiLz48UEFSQU0gaWQ9ImVudjJfYSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZW52Ml9hY3VydmUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVudjJfZCIgdmFsdWU9IjIyOC44ODI0NzY4MDY2NDA2Ii8+PFBBUkFNIGlkPSJlbnYyX2RjdXJ2ZSIgdmFsdWU9IjAuNSIvPjxQQVJBTSBpZD0iZW52Ml9yIiB2YWx1ZT0iMTUwLjAwMDEzNzMyOTEwMTYiLz48UEFSQU0gaWQ9ImVudjJfcyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZW52M19hIiB2YWx1ZT0iNC45OTk5OTk1MjMxNjI4NDIiLz48UEFSQU0gaWQ9ImVudjNfYWN1cnZlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlbnYzX2QiIHZhbHVlPSI1OTkuOTk5OTM4OTY0ODQzOCIvPjxQQVJBTSBpZD0iZW52M19kY3VydmUiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImVudjNfciIgdmFsdWU9IjM5OS45OTk5MDg0NDcyNjU2Ii8+PFBBUkFNIGlkPSJlbnYzX3MiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVudjRfYSIgdmFsdWU9IjQuOTk5OTk5NTIzMTYyODQyIi8+PFBBUkFNIGlkPSJlbnY0X2FjdXJ2ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZW52NF9kIiB2YWx1ZT0iNTk5Ljk5OTkzODk2NDg0MzgiLz48UEFSQU0gaWQ9ImVudjRfZGN1cnZlIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJlbnY0X3IiIHZhbHVlPSIzOTkuOTk5OTA4NDQ3MjY1NiIvPjxQQVJBTSBpZD0iZW52NF9zIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlcV9oaWdoX2ZyZXEiIHZhbHVlPSI4MDAwLjAiLz48UEFSQU0gaWQ9ImVxX2hpZ2hfZ2FpbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZXFfbG93X2ZyZXEiIHZhbHVlPSIxMjAuMDAwMDA3NjI5Mzk0NSIvPjxQQVJBTSBpZD0iZXFfbG93X2dhaW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVxX21pZF9mcmVxIiB2YWx1ZT0iMTIwMC4wMDAyNDQxNDA2MjUiLz48UEFSQU0gaWQ9ImVxX21pZF9nYWluIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlcV9taWRfcSIgdmFsdWU9IjAuODAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJlcV9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZXJhIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJlcmFfYW10IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJmbHQxX2N1dG9mZiIgdmFsdWU9IjIyOC40NzIxMzc0NTExNzE5Ii8+PFBBUkFNIGlkPSJmbHQxX2RyaXZlIiB2YWx1ZT0iMC4yMDAwMDAwMDI5ODAyMzIyIi8+PFBBUkFNIGlkPSJmbHQxX2VudmFtdCIgdmFsdWU9IjAuNDA4OTE5ODExMjQ4Nzc5MyIvPjxQQVJBTSBpZD0iZmx0MV9rZXl0cmsiIHZhbHVlPSIwLjMwMDAwMDAxMTkyMDkyOSIvPjxQQVJBTSBpZD0iZmx0MV9taXgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImZsdDFfb24iIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImZsdDFfcmVzIiB2YWx1ZT0iMC4yNTE4NjQxOTQ4Njk5OTUxIi8+PFBBUkFNIGlkPSJmbHQxX3R5cGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImZsdDJfY3V0b2ZmIiB2YWx1ZT0iMTk5Ljk5OTk2OTQ4MjQyMTkiLz48UEFSQU0gaWQ9ImZsdDJfZHJpdmUiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9ImZsdDJfZW52YW10IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJmbHQyX2tleXRyayIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZmx0Ml9taXgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImZsdDJfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImZsdDJfcmVzIiB2YWx1ZT0iMC4yMDAwMDAwMDI5ODAyMzIyIi8+PFBBUkFNIGlkPSJmbHQyX3R5cGUiIHZhbHVlPSI2LjAiLz48UEFSQU0gaWQ9ImZsdF9yb3V0aW5nIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJnbGlkZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMV9kaXYiIHZhbHVlPSI3LjAiLz48UEFSQU0gaWQ9ImxmbzFfZmFkZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMV9tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8xX3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8xX3JhdGUiIHZhbHVlPSIyLjAwMDAwMDIzODQxODU3OSIvPjxQQVJBTSBpZD0ibGZvMV9zaGFwZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMV9zeW5jIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8yX2RpdiIgdmFsdWU9IjcuMCIvPjxQQVJBTSBpZD0ibGZvMl9mYWRlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8yX21vZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzJfcGhhc2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzJfcmF0ZSIgdmFsdWU9IjIuMDAwMDAwMjM4NDE4NTc5Ii8+PFBBUkFNIGlkPSJsZm8yX3NoYXBlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8yX3N5bmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzNfZGl2IiB2YWx1ZT0iNy4wIi8+PFBBUkFNIGlkPSJsZm8zX2ZhZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzNfbW9kZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvM19waGFzZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvM19yYXRlIiB2YWx1ZT0iMi4wMDAwMDAyMzg0MTg1NzkiLz48UEFSQU0gaWQ9ImxmbzNfc2hhcGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzNfc3luYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvNF9kaXYiIHZhbHVlPSI3LjAiLz48UEFSQU0gaWQ9ImxmbzRfZmFkZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvNF9tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm80X3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm80X3JhdGUiIHZhbHVlPSIyLjAwMDAwMDIzODQxODU3OSIvPjxQQVJBTSBpZD0ibGZvNF9zaGFwZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvNF9zeW5jIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtYWNybzEiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1hY3JvMiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibWFjcm8zIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtYWNybzQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1hc3RlciIgdmFsdWU9Ii0wLjUiLz48UEFSQU0gaWQ9Im1vZDEwX2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTBfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxMF9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDExX2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTFfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxMV9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDEyX2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTJfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxMl9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDEzX2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTNfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxM19zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE0X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTRfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNF9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE1X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTVfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNV9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE2X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTZfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNl9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDFfYW10IiB2YWx1ZT0iMC4zNzEyMDc3MTQwODA4MTA1Ii8+PFBBUkFNIGlkPSJtb2QxX2RzdCIgdmFsdWU9IjI0LjAiLz48UEFSQU0gaWQ9Im1vZDFfc3JjIiB2YWx1ZT0iMTUuMCIvPjxQQVJBTSBpZD0ibW9kMl9hbXQiIHZhbHVlPSIwLjQ1NDQ3OTQ1NTk0Nzg3NiIvPjxQQVJBTSBpZD0ibW9kMl9kc3QiIHZhbHVlPSIyLjAiLz48UEFSQU0gaWQ9Im1vZDJfc3JjIiB2YWx1ZT0iMTYuMCIvPjxQQVJBTSBpZD0ibW9kM19hbXQiIHZhbHVlPSIwLjM3NzA0MDg2MzAzNzEwOTQiLz48UEFSQU0gaWQ9Im1vZDNfZHN0IiB2YWx1ZT0iNS4wIi8+PFBBUkFNIGlkPSJtb2QzX3NyYyIgdmFsdWU9IjE3LjAiLz48UEFSQU0gaWQ9Im1vZDRfYW10IiB2YWx1ZT0iMC4zMzQyOTAxNDY4Mjc2OTc4Ii8+PFBBUkFNIGlkPSJtb2Q0X2RzdCIgdmFsdWU9IjMyLjAiLz48UEFSQU0gaWQ9Im1vZDRfc3JjIiB2YWx1ZT0iMTguMCIvPjxQQVJBTSBpZD0ibW9kNV9hbXQiIHZhbHVlPSIwLjI2NDIwMDA5MTM2MTk5OTUiLz48UEFSQU0gaWQ9Im1vZDVfZHN0IiB2YWx1ZT0iMjQuMCIvPjxQQVJBTSBpZD0ibW9kNV9zcmMiIHZhbHVlPSIxMS4wIi8+PFBBUkFNIGlkPSJtb2Q2X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kNl9kc3QiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDZfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q3X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kN19kc3QiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDdfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q4X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kOF9kc3QiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDhfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q5X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kOV9kc3QiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDlfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtcGVfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1wZV9yYW5nZSIgdmFsdWU9IjQ4LjAiLz48UEFSQU0gaWQ9Im5vaXNlX2xldmVsIiB2YWx1ZT0iMC4zMDAwMDAwMTE5MjA5MjkiLz48UEFSQU0gaWQ9Im5vaXNlX29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJub2lzZV9yb3V0ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibm9pc2VfdHlwZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9ibGVuZCIgdmFsdWU9IjAuNzUiLz48UEFSQU0gaWQ9Im9zYzFfZGV0dW5lIiB2YWx1ZT0iMC4yNSIvPjxQQVJBTSBpZD0ib3NjMV9maW5lIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX2dkZW5zIiB2YWx1ZT0iMzAuMCIvPjxQQVJBTSBpZD0ib3NjMV9ncGl0Y2giIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfZ3JldiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9nc2NhbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9nc2l6ZSIgdmFsdWU9Ijg5Ljk5OTk5MjM3MDYwNTQ3Ii8+PFBBUkFNIGlkPSJvc2MxX2dzcHJheSIgdmFsdWU9IjAuMTAwMDAwMDAxNDkwMTE2MSIvPjxQQVJBTSBpZD0ib3NjMV9nc3JjIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MxX2xldmVsIiB2YWx1ZT0iMC43NSIvPjxQQVJBTSBpZD0ib3NjMV9tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX29jdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9vbiIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV9wYW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfcGhhc2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfcG9zIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MxX3JhbmQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzFfcm91dGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc2VtaSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zbGVuZCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV9zbG9vcCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zbHN0YXJ0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NvZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zcGFydCIgdmFsdWU9IjY0LjAiLz48UEFSQU0gaWQ9Im9zYzFfc3ByZWFkIiB2YWx1ZT0iMC42OTk5OTk5ODgwNzkwNzEiLz48UEFSQU0gaWQ9Im9zYzFfc3Jvb3QiIHZhbHVlPSI2MC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NzaGlmdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zc2hpbSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zc3RyZXRjaCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zdGlsdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zeGZhZGUiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9Im9zYzFfdGFibGUiIHZhbHVlPSIxNC4wIi8+PFBBUkFNIGlkPSJvc2MxX3VuaXNvbiIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV93YXJwIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3dhcnBhbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfYmxlbmQiIHZhbHVlPSIwLjc1Ii8+PFBBUkFNIGlkPSJvc2MyX2RldHVuZSIgdmFsdWU9IjAuMjUiLz48UEFSQU0gaWQ9Im9zYzJfZmluZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9nZGVucyIgdmFsdWU9IjMwLjAiLz48UEFSQU0gaWQ9Im9zYzJfZ3BpdGNoIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX2dyZXYiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfZ3NjYW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfZ3NpemUiIHZhbHVlPSI4OS45OTk5OTIzNzA2MDU0NyIvPjxQQVJBTSBpZD0ib3NjMl9nc3ByYXkiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9Im9zYzJfZ3NyYyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMl9sZXZlbCIgdmFsdWU9IjAuNzUiLz48UEFSQU0gaWQ9Im9zYzJfbW9kZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9vY3QiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfcGFuIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3BvcyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9yYW5kIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MyX3JvdXRlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3NlbWkiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc2xlbmQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzJfc2xvb3AiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc2xzdGFydCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zb2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc3BhcnQiIHZhbHVlPSI2NC4wIi8+PFBBUkFNIGlkPSJvc2MyX3NwcmVhZCIgdmFsdWU9IjAuNjk5OTk5OTg4MDc5MDcxIi8+PFBBUkFNIGlkPSJvc2MyX3Nyb290IiB2YWx1ZT0iNjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zc2hpZnQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc3NoaW0iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc3N0cmV0Y2giIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc3RpbHQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc3hmYWRlIiB2YWx1ZT0iMC4xMDAwMDAwMDE0OTAxMTYxIi8+PFBBUkFNIGlkPSJvc2MyX3RhYmxlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3VuaXNvbiIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMl93YXJwIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3dhcnBhbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfYmxlbmQiIHZhbHVlPSIwLjc1Ii8+PFBBUkFNIGlkPSJvc2MzX2RldHVuZSIgdmFsdWU9IjAuMjUiLz48UEFSQU0gaWQ9Im9zYzNfZmluZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19nZGVucyIgdmFsdWU9IjMwLjAiLz48UEFSQU0gaWQ9Im9zYzNfZ3BpdGNoIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX2dyZXYiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfZ3NjYW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfZ3NpemUiIHZhbHVlPSI4OS45OTk5OTIzNzA2MDU0NyIvPjxQQVJBTSBpZD0ib3NjM19nc3ByYXkiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9Im9zYzNfZ3NyYyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjM19sZXZlbCIgdmFsdWU9IjAuNzUiLz48UEFSQU0gaWQ9Im9zYzNfbW9kZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19vY3QiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfcGFuIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3BvcyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19yYW5kIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MzX3JvdXRlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3NlbWkiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc2xlbmQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzNfc2xvb3AiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc2xzdGFydCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zb2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc3BhcnQiIHZhbHVlPSI2NC4wIi8+PFBBUkFNIGlkPSJvc2MzX3NwcmVhZCIgdmFsdWU9IjAuNjk5OTk5OTg4MDc5MDcxIi8+PFBBUkFNIGlkPSJvc2MzX3Nyb290IiB2YWx1ZT0iNjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zc2hpZnQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc3NoaW0iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc3N0cmV0Y2giIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc3RpbHQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc3hmYWRlIiB2YWx1ZT0iMC4xMDAwMDAwMDE0OTAxMTYxIi8+PFBBUkFNIGlkPSJvc2MzX3RhYmxlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3VuaXNvbiIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjM193YXJwIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3dhcnBhbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9InBoYV9jZW50ZXIiIHZhbHVlPSI4MDAuMCIvPjxQQVJBTSBpZD0icGhhX2RlcHRoIiB2YWx1ZT0iMC42OTk5OTk5ODgwNzkwNzEiLz48UEFSQU0gaWQ9InBoYV9mYiIgdmFsdWU9IjAuNSIvPjxQQVJBTSBpZD0icGhhX21peCIgdmFsdWU9IjAuNSIvPjxQQVJBTSBpZD0icGhhX29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJwaGFfcmF0ZSIgdmFsdWU9IjAuMjk5OTk5OTgyMTE4NjA2NiIvPjxQQVJBTSBpZD0icG9seXBob255IiB2YWx1ZT0iOC4wIi8+PFBBUkFNIGlkPSJyZXZfZGFtcCIgdmFsdWU9IjAuNDAwMDAwMDA1OTYwNDY0NSIvPjxQQVJBTSBpZD0icmV2X2RlY2F5IiB2YWx1ZT0iMi40OTk5OTk3NjE1ODE0MjEiLz48UEFSQU0gaWQ9InJldl9taXgiIHZhbHVlPSIwLjI1Ii8+PFBBUkFNIGlkPSJyZXZfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9InJldl9wcmVkZWxheSIgdmFsdWU9IjEwLjAiLz48UEFSQU0gaWQ9InJldl9zaXplIiB2YWx1ZT0iMC42MDAwMDAwMjM4NDE4NTc5Ii8+PFBBUkFNIGlkPSJyZXZfd2lkdGgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9InN1Yl9sZXZlbCIgdmFsdWU9IjAuNDk3ODAxNjAxODg2NzQ5MyIvPjxQQVJBTSBpZD0ic3ViX29jdCIgdmFsdWU9Ii0xLjAiLz48UEFSQU0gaWQ9InN1Yl9vbiIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ic3ViX3JvdXRlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJzdWJfc2hhcGUiIHZhbHVlPSIyLjAiLz48UEFSQU0gaWQ9InRhcGVfYWdlIiB2YWx1ZT0iMC4zMDAwMDAwMTE5MjA5MjkiLz48UEFSQU0gaWQ9InRhcGVfZmx1dHRlciIgdmFsdWU9IjAuMjAwMDAwMDAyOTgwMjMyMiIvPjxQQVJBTSBpZD0idGFwZV9taXgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9InRhcGVfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9InRhcGVfc2F0IiB2YWx1ZT0iMC4zMDAwMDAwMTE5MjA5MjkiLz48UEFSQU0gaWQ9InRhcGVfd293IiB2YWx1ZT0iMC4zMDAwMDAwMTE5MjA5MjkiLz48UEFSQU0gaWQ9InZlbF9hbXAiIHZhbHVlPSIwLjM5NjA3NzYwMzEwMTczMDMiLz48UEFSQU0gaWQ9InZvaWNlX21vZGUiIHZhbHVlPSIwLjAiLz48L0hBTENZT04+AAAAAAAAAAAASlVDRVByaXZhdGVEYXRhAAEBQnlwYXNzAAEBAwAdAAAAAAAAAEpVQ0VQcml2YXRlRGF0YQ==",
+          "vendor": "Halcyon Audio"
+        },
+        "root": 60,
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "color": "#b574e8",
+        "func": {
+          "arp": {
+            "gate": 0.5,
+            "mode": 0,
+            "range": 1,
+            "rate": 6
+          },
+          "echo": {
+            "fade": 0.5,
+            "on": false,
+            "rate": 5,
+            "times": 3
+          },
+          "glide": 0.0,
+          "keyHi": 127,
+          "keyLo": 0,
+          "mono": false,
+          "swing": 0.0
+        },
+        "id": 1077,
+        "insert": 6,
+        "kind": "plugin",
+        "mute": false,
+        "name": "lead",
+        "pan": 0.0,
+        "plugin": {
+          "cid": "ABCDEF019182FAEB486C636E486C6331",
+          "format": "vst3",
+          "name": "Halcyon",
+          "path": "/usr/lib/Synkopa/plugins/Halcyon.vst3",
+          "state": "V0FWRS1WU1QzLVNUQVRFMSYzAAAAAAAAVkMyIeEyAAA8P3htbCB2ZXJzaW9uPSIxLjAiIGVuY29kaW5nPSJVVEYtOCI/PiA8SEFMQ1lPTiBwcmVzZXROYW1lPSJEdXN0eSBSYWNlciI+PFBBUkFNIGlkPSJhbmFsb2ciIHZhbHVlPSIwLjIwMDAwMDAwMjk4MDIzMjIiLz48UEFSQU0gaWQ9ImFycF9hMSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExMCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExMSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExMiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExMyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExNCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExNSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2ExNiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2EyIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9hNCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2E1IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTYiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9hNyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2E4IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTkiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9nYXRlIiB2YWx1ZT0iMC42MDAwMDAwMjM4NDE4NTc5Ii8+PFBBUkFNIGlkPSJhcnBfbGF0Y2giIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfb2N0IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9yYXRlIiB2YWx1ZT0iMTMuMCIvPjxQQVJBTSBpZD0iYXJwX3MxIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczEwIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczExIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczEyIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczEzIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczE0IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczE1IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczE2IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczIiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3M0IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczUiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zNiIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3M3IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zOSIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3N0ZXBzIiB2YWx1ZT0iMTYuMCIvPjxQQVJBTSBpZD0iYXJwX3N3aW5nIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJiZW5kX3JhbmdlIiB2YWx1ZT0iMi4wIi8+PFBBUkFNIGlkPSJjaG9fZGVwdGgiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImNob19taXgiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImNob19tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJjaG9fb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImNob19yYXRlIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJjaG9fd2lkdGgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImNvbXBfYXR0YWNrIiB2YWx1ZT0iNS4wMDAwMDA5NTM2NzQzMTYiLz48UEFSQU0gaWQ9ImNvbXBfZ2FpbiIgdmFsdWU9IjQuMCIvPjxQQVJBTSBpZD0iY29tcF9taXgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImNvbXBfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImNvbXBfcmF0aW8iIHZhbHVlPSI0LjAiLz48UEFSQU0gaWQ9ImNvbXBfcmVsZWFzZSIgdmFsdWU9IjExOS45OTk5OTIzNzA2MDU1Ii8+PFBBUkFNIGlkPSJjb21wX3RocmVzaCIgdmFsdWU9Ii0xOC4wIi8+PFBBUkFNIGlkPSJkaXN0X2RyaXZlIiB2YWx1ZT0iOS4wIi8+PFBBUkFNIGlkPSJkaXN0X21peCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iZGlzdF9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZGlzdF90b25lIiB2YWx1ZT0iMTIwMDAuMCIvPjxQQVJBTSBpZD0iZGlzdF90eXBlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJkbHlfZGl2IiB2YWx1ZT0iOS4wIi8+PFBBUkFNIGlkPSJkbHlfZmIiIHZhbHVlPSIwLjQ5MzMwMzQ0Nzk2MTgwNzMiLz48UEFSQU0gaWQ9ImRseV9oaWdoY3V0IiB2YWx1ZT0iNTI3NS41MTA3NDIxODc1Ii8+PFBBUkFNIGlkPSJkbHlfbG93Y3V0IiB2YWx1ZT0iMjEwLjI0MTk0MzM1OTM3NSIvPjxQQVJBTSBpZD0iZGx5X21peCIgdmFsdWU9IjAuMTEzNjg5NTcxNjE5MDMzOCIvPjxQQVJBTSBpZD0iZGx5X29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJkbHlfcGluZyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iZGx5X3N5bmMiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImRseV90aW1lIiB2YWx1ZT0iMzc1LjAwMDA2MTAzNTE1NjIiLz48UEFSQU0gaWQ9ImVudjFfYSIgdmFsdWU9IjE1Ljg3MzEzMTc1MjAxNDE2Ii8+PFBBUkFNIGlkPSJlbnYxX2FjdXJ2ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZW52MV9kIiB2YWx1ZT0iMzIzLjI0NDE3MTE0MjU3ODEiLz48UEFSQU0gaWQ9ImVudjFfZGN1cnZlIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJlbnYxX3IiIHZhbHVlPSIzNTcuNDg1MTY4NDU3MDMxMiIvPjxQQVJBTSBpZD0iZW52MV9zIiB2YWx1ZT0iMC45NTkyMzg2NDg0MTQ2MTE4Ii8+PFBBUkFNIGlkPSJlbnYyX2EiIHZhbHVlPSI0Ljk5OTk5OTUyMzE2Mjg0MiIvPjxQQVJBTSBpZD0iZW52Ml9hY3VydmUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVudjJfZCIgdmFsdWU9IjU5OS45OTk5Mzg5NjQ4NDM4Ii8+PFBBUkFNIGlkPSJlbnYyX2RjdXJ2ZSIgdmFsdWU9IjAuNSIvPjxQQVJBTSBpZD0iZW52Ml9yIiB2YWx1ZT0iMzk5Ljk5OTkwODQ0NzI2NTYiLz48UEFSQU0gaWQ9ImVudjJfcyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZW52M19hIiB2YWx1ZT0iNC45OTk5OTk1MjMxNjI4NDIiLz48UEFSQU0gaWQ9ImVudjNfYWN1cnZlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlbnYzX2QiIHZhbHVlPSI1OTkuOTk5OTM4OTY0ODQzOCIvPjxQQVJBTSBpZD0iZW52M19kY3VydmUiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImVudjNfciIgdmFsdWU9IjM5OS45OTk5MDg0NDcyNjU2Ii8+PFBBUkFNIGlkPSJlbnYzX3MiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVudjRfYSIgdmFsdWU9IjQuOTk5OTk5NTIzMTYyODQyIi8+PFBBUkFNIGlkPSJlbnY0X2FjdXJ2ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZW52NF9kIiB2YWx1ZT0iNTk5Ljk5OTkzODk2NDg0MzgiLz48UEFSQU0gaWQ9ImVudjRfZGN1cnZlIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJlbnY0X3IiIHZhbHVlPSIzOTkuOTk5OTA4NDQ3MjY1NiIvPjxQQVJBTSBpZD0iZW52NF9zIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlcV9oaWdoX2ZyZXEiIHZhbHVlPSI4MDAwLjAiLz48UEFSQU0gaWQ9ImVxX2hpZ2hfZ2FpbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZXFfbG93X2ZyZXEiIHZhbHVlPSIxMjAuMDAwMDA3NjI5Mzk0NSIvPjxQQVJBTSBpZD0iZXFfbG93X2dhaW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVxX21pZF9mcmVxIiB2YWx1ZT0iMTIwMC4wMDAyNDQxNDA2MjUiLz48UEFSQU0gaWQ9ImVxX21pZF9nYWluIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlcV9taWRfcSIgdmFsdWU9IjAuODAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJlcV9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZXJhIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJlcmFfYW10IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJmbHQxX2N1dG9mZiIgdmFsdWU9IjU5MTQuNjU5NjY3OTY4NzUiLz48UEFSQU0gaWQ9ImZsdDFfZHJpdmUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImZsdDFfZW52YW10IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJmbHQxX2tleXRyayIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZmx0MV9taXgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImZsdDFfb24iIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImZsdDFfcmVzIiB2YWx1ZT0iMC4xMDAwMDAwMDE0OTAxMTYxIi8+PFBBUkFNIGlkPSJmbHQxX3R5cGUiIHZhbHVlPSI0LjAiLz48UEFSQU0gaWQ9ImZsdDJfY3V0b2ZmIiB2YWx1ZT0iMTk5Ljk5OTk2OTQ4MjQyMTkiLz48UEFSQU0gaWQ9ImZsdDJfZHJpdmUiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9ImZsdDJfZW52YW10IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJmbHQyX2tleXRyayIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZmx0Ml9taXgiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImZsdDJfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImZsdDJfcmVzIiB2YWx1ZT0iMC4yMDAwMDAwMDI5ODAyMzIyIi8+PFBBUkFNIGlkPSJmbHQyX3R5cGUiIHZhbHVlPSI2LjAiLz48UEFSQU0gaWQ9ImZsdF9yb3V0aW5nIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJnbGlkZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMV9kaXYiIHZhbHVlPSI3LjAiLz48UEFSQU0gaWQ9ImxmbzFfZmFkZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMV9tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8xX3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8xX3JhdGUiIHZhbHVlPSIyLjAwMDAwMDIzODQxODU3OSIvPjxQQVJBTSBpZD0ibGZvMV9zaGFwZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMV9zeW5jIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8yX2RpdiIgdmFsdWU9IjcuMCIvPjxQQVJBTSBpZD0ibGZvMl9mYWRlIiB2YWx1ZT0iNDEwLjk3MTM3NDUxMTcxODgiLz48UEFSQU0gaWQ9ImxmbzJfbW9kZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMl9waGFzZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMl9yYXRlIiB2YWx1ZT0iNC44OTQzNjM0MDMzMjAzMTIiLz48UEFSQU0gaWQ9ImxmbzJfc2hhcGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzJfc3luYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvM19kaXYiIHZhbHVlPSI3LjAiLz48UEFSQU0gaWQ9ImxmbzNfZmFkZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvM19tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8zX3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8zX3JhdGUiIHZhbHVlPSIyLjAwMDAwMDIzODQxODU3OSIvPjxQQVJBTSBpZD0ibGZvM19zaGFwZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvM19zeW5jIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm80X2RpdiIgdmFsdWU9IjcuMCIvPjxQQVJBTSBpZD0ibGZvNF9mYWRlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm80X21vZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzRfcGhhc2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzRfcmF0ZSIgdmFsdWU9IjIuMDAwMDAwMjM4NDE4NTc5Ii8+PFBBUkFNIGlkPSJsZm80X3NoYXBlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm80X3N5bmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1hY3JvMSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibWFjcm8yIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtYWNybzMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1hY3JvNCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibWFzdGVyIiB2YWx1ZT0iLTExLjIwMDAwMDc2MjkzOTQ1Ii8+PFBBUkFNIGlkPSJtb2QxMF9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDEwX2RzdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTBfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxMV9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDExX2RzdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTFfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxMl9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDEyX2RzdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTJfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxM19hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDEzX2RzdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTNfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNF9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE0X2RzdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTRfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNV9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE1X2RzdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTVfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNl9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE2X2RzdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTZfc3JjIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxX2FtdCIgdmFsdWU9IjAuMDAzNjEzNDcxOTg0ODYzMjgxIi8+PFBBUkFNIGlkPSJtb2QxX2RzdCIgdmFsdWU9IjM2LjAiLz48UEFSQU0gaWQ9Im1vZDFfc3JjIiB2YWx1ZT0iNi4wIi8+PFBBUkFNIGlkPSJtb2QyX2FtdCIgdmFsdWU9IjAuNDM4Nzc3NDQ2NzQ2ODI2MiIvPjxQQVJBTSBpZD0ibW9kMl9kc3QiIHZhbHVlPSIyNC4wIi8+PFBBUkFNIGlkPSJtb2QyX3NyYyIgdmFsdWU9IjE1LjAiLz48UEFSQU0gaWQ9Im1vZDNfYW10IiB2YWx1ZT0iMC4zOTcyNDM4NTczODM3MjgiLz48UEFSQU0gaWQ9Im1vZDNfZHN0IiB2YWx1ZT0iMi4wIi8+PFBBUkFNIGlkPSJtb2QzX3NyYyIgdmFsdWU9IjE2LjAiLz48UEFSQU0gaWQ9Im1vZDRfYW10IiB2YWx1ZT0iMC40ODQyNjk4NTc0MDY2MTYyIi8+PFBBUkFNIGlkPSJtb2Q0X2RzdCIgdmFsdWU9IjUuMCIvPjxQQVJBTSBpZD0ibW9kNF9zcmMiIHZhbHVlPSIxNy4wIi8+PFBBUkFNIGlkPSJtb2Q1X2FtdCIgdmFsdWU9IjAuMzI2NDU4MzM0OTIyNzkwNSIvPjxQQVJBTSBpZD0ibW9kNV9kc3QiIHZhbHVlPSIzMi4wIi8+PFBBUkFNIGlkPSJtb2Q1X3NyYyIgdmFsdWU9IjE4LjAiLz48UEFSQU0gaWQ9Im1vZDZfYW10IiB2YWx1ZT0iMC4yNzczNDczMjYyNzg2ODY1Ii8+PFBBUkFNIGlkPSJtb2Q2X2RzdCIgdmFsdWU9IjI0LjAiLz48UEFSQU0gaWQ9Im1vZDZfc3JjIiB2YWx1ZT0iMTEuMCIvPjxQQVJBTSBpZD0ibW9kN19hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDdfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q3X3NyYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kOF9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDhfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q4X3NyYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kOV9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDlfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q5X3NyYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibXBlX29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtcGVfcmFuZ2UiIHZhbHVlPSI0OC4wIi8+PFBBUkFNIGlkPSJub2lzZV9sZXZlbCIgdmFsdWU9IjAuMzAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJub2lzZV9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibm9pc2Vfcm91dGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im5vaXNlX3R5cGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfYmxlbmQiIHZhbHVlPSIwLjgwMDAwMDAxMTkyMDkyOSIvPjxQQVJBTSBpZD0ib3NjMV9kZXR1bmUiIHZhbHVlPSIwLjQxNTIwODM5OTI5NTgwNjkiLz48UEFSQU0gaWQ9Im9zYzFfZmluZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9nZGVucyIgdmFsdWU9IjMwLjAiLz48UEFSQU0gaWQ9Im9zYzFfZ3BpdGNoIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX2dyZXYiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfZ3NjYW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfZ3NpemUiIHZhbHVlPSI4OS45OTk5OTIzNzA2MDU0NyIvPjxQQVJBTSBpZD0ib3NjMV9nc3ByYXkiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9Im9zYzFfZ3NyYyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV9sZXZlbCIgdmFsdWU9IjAuNzUiLz48UEFSQU0gaWQ9Im9zYzFfbW9kZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9vY3QiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfb24iIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzFfcGFuIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3BvcyIgdmFsdWU9IjAuOTAwOTY1MjEzNzc1NjM0OCIvPjxQQVJBTSBpZD0ib3NjMV9yYW5kIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MxX3JvdXRlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NlbWkiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc2xlbmQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzFfc2xvb3AiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc2xzdGFydCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zb2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc3BhcnQiIHZhbHVlPSI2NC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NwcmVhZCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV9zcm9vdCIgdmFsdWU9IjYwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc3NoaWZ0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NzaGltIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NzdHJldGNoIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3N0aWx0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3N4ZmFkZSIgdmFsdWU9IjAuMTAwMDAwMDAxNDkwMTE2MSIvPjxQQVJBTSBpZD0ib3NjMV90YWJsZSIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV91bmlzb24iIHZhbHVlPSI5LjAiLz48UEFSQU0gaWQ9Im9zYzFfd2FycCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV93YXJwYW10IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX2JsZW5kIiB2YWx1ZT0iMC43NSIvPjxQQVJBTSBpZD0ib3NjMl9kZXR1bmUiIHZhbHVlPSIwLjI1Ii8+PFBBUkFNIGlkPSJvc2MyX2ZpbmUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfZ2RlbnMiIHZhbHVlPSIzMC4wIi8+PFBBUkFNIGlkPSJvc2MyX2dwaXRjaCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9ncmV2IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX2dzY2FuIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX2dzaXplIiB2YWx1ZT0iODkuOTk5OTkyMzcwNjA1NDciLz48UEFSQU0gaWQ9Im9zYzJfZ3NwcmF5IiB2YWx1ZT0iMC4xMDAwMDAwMDE0OTAxMTYxIi8+PFBBUkFNIGlkPSJvc2MyX2dzcmMiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzJfbGV2ZWwiIHZhbHVlPSIwLjc1Ii8+PFBBUkFNIGlkPSJvc2MyX21vZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfb2N0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3BhbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9waGFzZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9wb3MiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfcmFuZCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMl9yb3V0ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zZW1pIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3NsZW5kIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MyX3Nsb29wIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3Nsc3RhcnQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc29lIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3NwYXJ0IiB2YWx1ZT0iNjQuMCIvPjxQQVJBTSBpZD0ib3NjMl9zcHJlYWQiIHZhbHVlPSIwLjY5OTk5OTk4ODA3OTA3MSIvPjxQQVJBTSBpZD0ib3NjMl9zcm9vdCIgdmFsdWU9IjYwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc3NoaWZ0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3NzaGltIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3NzdHJldGNoIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3N0aWx0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3N4ZmFkZSIgdmFsdWU9IjAuMTAwMDAwMDAxNDkwMTE2MSIvPjxQQVJBTSBpZD0ib3NjMl90YWJsZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl91bmlzb24iIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzJfd2FycCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl93YXJwYW10IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX2JsZW5kIiB2YWx1ZT0iMC43NSIvPjxQQVJBTSBpZD0ib3NjM19kZXR1bmUiIHZhbHVlPSIwLjI1Ii8+PFBBUkFNIGlkPSJvc2MzX2ZpbmUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfZ2RlbnMiIHZhbHVlPSIzMC4wIi8+PFBBUkFNIGlkPSJvc2MzX2dwaXRjaCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19ncmV2IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX2dzY2FuIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX2dzaXplIiB2YWx1ZT0iODkuOTk5OTkyMzcwNjA1NDciLz48UEFSQU0gaWQ9Im9zYzNfZ3NwcmF5IiB2YWx1ZT0iMC4xMDAwMDAwMDE0OTAxMTYxIi8+PFBBUkFNIGlkPSJvc2MzX2dzcmMiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzNfbGV2ZWwiIHZhbHVlPSIwLjc1Ii8+PFBBUkFNIGlkPSJvc2MzX21vZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfb2N0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3BhbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19waGFzZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19wb3MiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfcmFuZCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjM19yb3V0ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zZW1pIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3NsZW5kIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MzX3Nsb29wIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3Nsc3RhcnQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc29lIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3NwYXJ0IiB2YWx1ZT0iNjQuMCIvPjxQQVJBTSBpZD0ib3NjM19zcHJlYWQiIHZhbHVlPSIwLjY5OTk5OTk4ODA3OTA3MSIvPjxQQVJBTSBpZD0ib3NjM19zcm9vdCIgdmFsdWU9IjYwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc3NoaWZ0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3NzaGltIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3NzdHJldGNoIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3N0aWx0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3N4ZmFkZSIgdmFsdWU9IjAuMTAwMDAwMDAxNDkwMTE2MSIvPjxQQVJBTSBpZD0ib3NjM190YWJsZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM191bmlzb24iIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzNfd2FycCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM193YXJwYW10IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJwaGFfY2VudGVyIiB2YWx1ZT0iODAwLjAiLz48UEFSQU0gaWQ9InBoYV9kZXB0aCIgdmFsdWU9IjAuNjk5OTk5OTg4MDc5MDcxIi8+PFBBUkFNIGlkPSJwaGFfZmIiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9InBoYV9taXgiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9InBoYV9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0icGhhX3JhdGUiIHZhbHVlPSIwLjI5OTk5OTk4MjExODYwNjYiLz48UEFSQU0gaWQ9InBvbHlwaG9ueSIgdmFsdWU9IjguMCIvPjxQQVJBTSBpZD0icmV2X2RhbXAiIHZhbHVlPSIwLjQ4ODExMTQzNjM2NzAzNDkiLz48UEFSQU0gaWQ9InJldl9kZWNheSIgdmFsdWU9IjYuMjk0NDU1MDUxNDIyMTE5Ii8+PFBBUkFNIGlkPSJyZXZfbWl4IiB2YWx1ZT0iMC4zMTIyOTczMTQ0MDU0NDEzIi8+PFBBUkFNIGlkPSJyZXZfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9InJldl9wcmVkZWxheSIgdmFsdWU9IjM1Ljc5OTk5OTIzNzA2MDU1Ii8+PFBBUkFNIGlkPSJyZXZfc2l6ZSIgdmFsdWU9IjAuNDg0Mzk5ODU1MTM2ODcxMyIvPjxQQVJBTSBpZD0icmV2X3dpZHRoIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJzdWJfbGV2ZWwiIHZhbHVlPSIwLjYwMDAwMDAyMzg0MTg1NzkiLz48UEFSQU0gaWQ9InN1Yl9vY3QiIHZhbHVlPSItMS4wIi8+PFBBUkFNIGlkPSJzdWJfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9InN1Yl9yb3V0ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ic3ViX3NoYXBlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJ0YXBlX2FnZSIgdmFsdWU9IjAuMzAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJ0YXBlX2ZsdXR0ZXIiIHZhbHVlPSIwLjIwMDAwMDAwMjk4MDIzMjIiLz48UEFSQU0gaWQ9InRhcGVfbWl4IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJ0YXBlX29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJ0YXBlX3NhdCIgdmFsdWU9IjAuMzAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJ0YXBlX3dvdyIgdmFsdWU9IjAuMzAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJ2ZWxfYW1wIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJ2b2ljZV9tb2RlIiB2YWx1ZT0iMC4wIi8+PC9IQUxDWU9OPgAAAAAAAAAAAEpVQ0VQcml2YXRlRGF0YQABAUJ5cGFzcwABAQMAHQAAAAAAAABKVUNFUHJpdmF0ZURhdGE=",
+          "vendor": "Halcyon Audio"
+        },
+        "root": 60,
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "color": "#d88be3",
+        "func": {
+          "arp": {
+            "gate": 0.5,
+            "mode": 0,
+            "range": 1,
+            "rate": 6
+          },
+          "echo": {
+            "fade": 0.5,
+            "on": false,
+            "rate": 5,
+            "times": 3
+          },
+          "glide": 0.0,
+          "keyHi": 127,
+          "keyLo": 0,
+          "mono": false,
+          "swing": 0.0
+        },
+        "id": 1126,
+        "insert": 7,
+        "kind": "plugin",
+        "mute": false,
+        "name": "chords",
+        "pan": 0.0,
+        "plugin": {
+          "cid": "ABCDEF019182FAEB486C636E486C6331",
+          "format": "vst3",
+          "name": "Halcyon",
+          "path": "/usr/lib/Synkopa/plugins/Halcyon.vst3",
+          "state": "V0FWRS1WU1QzLVNUQVRFMfwyAAAAAAAAVkMyIbcyAAA8P3htbCB2ZXJzaW9uPSIxLjAiIGVuY29kaW5nPSJVVEYtOCI/PiA8SEFMQ1lPTiBwcmVzZXROYW1lPSJOb3J0aGVybiBCbG9vbSI+PFBBUkFNIGlkPSJhbmFsb2ciIHZhbHVlPSIwLjUxMzM3ODM4MTcyOTEyNiIvPjxQQVJBTSBpZD0iYXJwX2ExIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTEwIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTExIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTEyIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTEzIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTE0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTE1IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTE2IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTIiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9hMyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2E0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9hNiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2E3IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJhcnBfYTgiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9hOSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX2dhdGUiIHZhbHVlPSIwLjYwMDAwMDAyMzg0MTg1NzkiLz48UEFSQU0gaWQ9ImFycF9sYXRjaCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX21vZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImFycF9vY3QiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iYXJwX3JhdGUiIHZhbHVlPSIxMy4wIi8+PFBBUkFNIGlkPSJhcnBfczEiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMTAiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMTEiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMTIiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMTMiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMTQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMTUiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMTYiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zMiIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3MzIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zNSIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3M2IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfczciIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9ImFycF9zOCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iYXJwX3M5IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJhcnBfc3RlcHMiIHZhbHVlPSIxNi4wIi8+PFBBUkFNIGlkPSJhcnBfc3dpbmciIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImJlbmRfcmFuZ2UiIHZhbHVlPSIyLjAiLz48UEFSQU0gaWQ9ImNob19kZXB0aCIgdmFsdWU9IjAuNSIvPjxQQVJBTSBpZD0iY2hvX21peCIgdmFsdWU9IjAuNSIvPjxQQVJBTSBpZD0iY2hvX21vZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImNob19vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iY2hvX3JhdGUiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImNob193aWR0aCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iY29tcF9hdHRhY2siIHZhbHVlPSI1LjAwMDAwMDk1MzY3NDMxNiIvPjxQQVJBTSBpZD0iY29tcF9nYWluIiB2YWx1ZT0iNC4wIi8+PFBBUkFNIGlkPSJjb21wX21peCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iY29tcF9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iY29tcF9yYXRpbyIgdmFsdWU9IjQuMCIvPjxQQVJBTSBpZD0iY29tcF9yZWxlYXNlIiB2YWx1ZT0iMTE5Ljk5OTk5MjM3MDYwNTUiLz48UEFSQU0gaWQ9ImNvbXBfdGhyZXNoIiB2YWx1ZT0iLTE4LjAiLz48UEFSQU0gaWQ9ImRpc3RfZHJpdmUiIHZhbHVlPSI5LjAiLz48UEFSQU0gaWQ9ImRpc3RfbWl4IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJkaXN0X29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJkaXN0X3RvbmUiIHZhbHVlPSIxMjAwMC4wIi8+PFBBUkFNIGlkPSJkaXN0X3R5cGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImRseV9kaXYiIHZhbHVlPSI5LjAiLz48UEFSQU0gaWQ9ImRseV9mYiIgdmFsdWU9IjAuNDAwMDAwMDA1OTYwNDY0NSIvPjxQQVJBTSBpZD0iZGx5X2hpZ2hjdXQiIHZhbHVlPSI1OTk5Ljk5OTUxMTcxODc1Ii8+PFBBUkFNIGlkPSJkbHlfbG93Y3V0IiB2YWx1ZT0iMTUwLjAwMDA0NTc3NjM2NzIiLz48UEFSQU0gaWQ9ImRseV9taXgiIHZhbHVlPSIwLjI1Ii8+PFBBUkFNIGlkPSJkbHlfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImRseV9waW5nIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJkbHlfc3luYyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iZGx5X3RpbWUiIHZhbHVlPSIzNzUuMDAwMDYxMDM1MTU2MiIvPjxQQVJBTSBpZD0iZW52MV9hIiB2YWx1ZT0iNjUzLjcxNjAwMzQxNzk2ODgiLz48UEFSQU0gaWQ9ImVudjFfYWN1cnZlIiB2YWx1ZT0iMC40Njg1MjU1Mjg5MDc3NzU5Ii8+PFBBUkFNIGlkPSJlbnYxX2QiIHZhbHVlPSIyNzAwLjA4NDIyODUxNTYyNSIvPjxQQVJBTSBpZD0iZW52MV9kY3VydmUiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImVudjFfciIgdmFsdWU9IjQ5NjMuODQ2MTkxNDA2MjUiLz48UEFSQU0gaWQ9ImVudjFfcyIgdmFsdWU9IjAuNzI3OTcyODA1NTAwMDMwNSIvPjxQQVJBTSBpZD0iZW52Ml9hIiB2YWx1ZT0iNC45OTk5OTk1MjMxNjI4NDIiLz48UEFSQU0gaWQ9ImVudjJfYWN1cnZlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlbnYyX2QiIHZhbHVlPSI1OTkuOTk5OTM4OTY0ODQzOCIvPjxQQVJBTSBpZD0iZW52Ml9kY3VydmUiIHZhbHVlPSIwLjUiLz48UEFSQU0gaWQ9ImVudjJfciIgdmFsdWU9IjM5OS45OTk5MDg0NDcyNjU2Ii8+PFBBUkFNIGlkPSJlbnYyX3MiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVudjNfYSIgdmFsdWU9IjQuOTk5OTk5NTIzMTYyODQyIi8+PFBBUkFNIGlkPSJlbnYzX2FjdXJ2ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZW52M19kIiB2YWx1ZT0iNTk5Ljk5OTkzODk2NDg0MzgiLz48UEFSQU0gaWQ9ImVudjNfZGN1cnZlIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJlbnYzX3IiIHZhbHVlPSIzOTkuOTk5OTA4NDQ3MjY1NiIvPjxQQVJBTSBpZD0iZW52M19zIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlbnY0X2EiIHZhbHVlPSI0Ljk5OTk5OTUyMzE2Mjg0MiIvPjxQQVJBTSBpZD0iZW52NF9hY3VydmUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVudjRfZCIgdmFsdWU9IjU5OS45OTk5Mzg5NjQ4NDM4Ii8+PFBBUkFNIGlkPSJlbnY0X2RjdXJ2ZSIgdmFsdWU9IjAuNSIvPjxQQVJBTSBpZD0iZW52NF9yIiB2YWx1ZT0iMzk5Ljk5OTkwODQ0NzI2NTYiLz48UEFSQU0gaWQ9ImVudjRfcyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZXFfaGlnaF9mcmVxIiB2YWx1ZT0iODAwMC4wIi8+PFBBUkFNIGlkPSJlcV9oaWdoX2dhaW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVxX2xvd19mcmVxIiB2YWx1ZT0iMTIwLjAwMDAwNzYyOTM5NDUiLz48UEFSQU0gaWQ9ImVxX2xvd19nYWluIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJlcV9taWRfZnJlcSIgdmFsdWU9IjEyMDAuMDAwMjQ0MTQwNjI1Ii8+PFBBUkFNIGlkPSJlcV9taWRfZ2FpbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZXFfbWlkX3EiIHZhbHVlPSIwLjgwMDAwMDAxMTkyMDkyOSIvPjxQQVJBTSBpZD0iZXFfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImVyYSIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iZXJhX2FtdCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iZmx0MV9jdXRvZmYiIHZhbHVlPSI1OTI3LjM4MjMyNDIxODc1Ii8+PFBBUkFNIGlkPSJmbHQxX2RyaXZlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJmbHQxX2VudmFtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZmx0MV9rZXl0cmsiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImZsdDFfbWl4IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJmbHQxX29uIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJmbHQxX3JlcyIgdmFsdWU9IjAuMTAwMDAwMDAxNDkwMTE2MSIvPjxQQVJBTSBpZD0iZmx0MV90eXBlIiB2YWx1ZT0iNC4wIi8+PFBBUkFNIGlkPSJmbHQyX2N1dG9mZiIgdmFsdWU9IjI2NC42NjQ1ODEyOTg4MjgxIi8+PFBBUkFNIGlkPSJmbHQyX2RyaXZlIiB2YWx1ZT0iMC4xMDAwMDAwMDE0OTAxMTYxIi8+PFBBUkFNIGlkPSJmbHQyX2VudmFtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0iZmx0Ml9rZXl0cmsiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImZsdDJfbWl4IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJmbHQyX29uIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJmbHQyX3JlcyIgdmFsdWU9IjAuMjAwMDAwMDAyOTgwMjMyMiIvPjxQQVJBTSBpZD0iZmx0Ml90eXBlIiB2YWx1ZT0iNi4wIi8+PFBBUkFNIGlkPSJmbHRfcm91dGluZyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0iZ2xpZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzFfZGl2IiB2YWx1ZT0iNy4wIi8+PFBBUkFNIGlkPSJsZm8xX2ZhZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzFfbW9kZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMV9waGFzZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMV9yYXRlIiB2YWx1ZT0iMi4wMDAwMDAyMzg0MTg1NzkiLz48UEFSQU0gaWQ9ImxmbzFfc2hhcGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzFfc3luYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMl9kaXYiIHZhbHVlPSI3LjAiLz48UEFSQU0gaWQ9ImxmbzJfZmFkZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMl9tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8yX3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8yX3JhdGUiIHZhbHVlPSIyLjAwMDAwMDIzODQxODU3OSIvPjxQQVJBTSBpZD0ibGZvMl9zaGFwZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvMl9zeW5jIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8zX2RpdiIgdmFsdWU9IjcuMCIvPjxQQVJBTSBpZD0ibGZvM19mYWRlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8zX21vZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzNfcGhhc2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzNfcmF0ZSIgdmFsdWU9IjIuMDAwMDAwMjM4NDE4NTc5Ii8+PFBBUkFNIGlkPSJsZm8zX3NoYXBlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJsZm8zX3N5bmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzRfZGl2IiB2YWx1ZT0iNy4wIi8+PFBBUkFNIGlkPSJsZm80X2ZhZGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzRfbW9kZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvNF9waGFzZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibGZvNF9yYXRlIiB2YWx1ZT0iMi4wMDAwMDAyMzg0MTg1NzkiLz48UEFSQU0gaWQ9ImxmbzRfc2hhcGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9ImxmbzRfc3luYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibWFjcm8xIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtYWNybzIiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1hY3JvMyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibWFjcm80IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtYXN0ZXIiIHZhbHVlPSItMTAuNzAwMDAwNzYyOTM5NDUiLz48UEFSQU0gaWQ9Im1vZDEwX2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTBfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxMF9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDExX2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTFfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxMV9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDEyX2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTJfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxMl9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDEzX2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTNfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxM19zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE0X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTRfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNF9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE1X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTVfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNV9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDE2X2FtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kMTZfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2QxNl9zcmMiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDFfYW10IiB2YWx1ZT0iMC4yNjE0NDYzNTY3NzMzNzY1Ii8+PFBBUkFNIGlkPSJtb2QxX2RzdCIgdmFsdWU9IjI0LjAiLz48UEFSQU0gaWQ9Im1vZDFfc3JjIiB2YWx1ZT0iMTUuMCIvPjxQQVJBTSBpZD0ibW9kMl9hbXQiIHZhbHVlPSIwLjQzMTU1MjY0ODU0NDMxMTUiLz48UEFSQU0gaWQ9Im1vZDJfZHN0IiB2YWx1ZT0iMi4wIi8+PFBBUkFNIGlkPSJtb2QyX3NyYyIgdmFsdWU9IjE2LjAiLz48UEFSQU0gaWQ9Im1vZDNfYW10IiB2YWx1ZT0iMC4zNDQwMTI0OTg4NTU1OTA4Ii8+PFBBUkFNIGlkPSJtb2QzX2RzdCIgdmFsdWU9IjUuMCIvPjxQQVJBTSBpZD0ibW9kM19zcmMiIHZhbHVlPSIxNy4wIi8+PFBBUkFNIGlkPSJtb2Q0X2FtdCIgdmFsdWU9IjAuMzE4NTE1ODk2Nzk3MTgwMiIvPjxQQVJBTSBpZD0ibW9kNF9kc3QiIHZhbHVlPSIzMi4wIi8+PFBBUkFNIGlkPSJtb2Q0X3NyYyIgdmFsdWU9IjE4LjAiLz48UEFSQU0gaWQ9Im1vZDVfYW10IiB2YWx1ZT0iMC4yMzgwNDAyMDg4MTY1MjgzIi8+PFBBUkFNIGlkPSJtb2Q1X2RzdCIgdmFsdWU9IjI0LjAiLz48UEFSQU0gaWQ9Im1vZDVfc3JjIiB2YWx1ZT0iMTEuMCIvPjxQQVJBTSBpZD0ibW9kNl9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDZfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q2X3NyYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kN19hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDdfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q3X3NyYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kOF9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDhfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q4X3NyYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibW9kOV9hbXQiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im1vZDlfZHN0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtb2Q5X3NyYyIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibXBlX29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJtcGVfcmFuZ2UiIHZhbHVlPSI0OC4wIi8+PFBBUkFNIGlkPSJub2lzZV9sZXZlbCIgdmFsdWU9IjAuMzAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJub2lzZV9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ibm9pc2Vfcm91dGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im5vaXNlX3R5cGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfYmxlbmQiIHZhbHVlPSIwLjgwMDAwMDAxMTkyMDkyOSIvPjxQQVJBTSBpZD0ib3NjMV9kZXR1bmUiIHZhbHVlPSIwLjM5NTMxMDE5MzMwMDI0NzIiLz48UEFSQU0gaWQ9Im9zYzFfZmluZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9nZGVucyIgdmFsdWU9IjMwLjAiLz48UEFSQU0gaWQ9Im9zYzFfZ3BpdGNoIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX2dyZXYiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfZ3NjYW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfZ3NpemUiIHZhbHVlPSI4OS45OTk5OTIzNzA2MDU0NyIvPjxQQVJBTSBpZD0ib3NjMV9nc3ByYXkiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9Im9zYzFfZ3NyYyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV9sZXZlbCIgdmFsdWU9IjAuNzUiLz48UEFSQU0gaWQ9Im9zYzFfbW9kZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9vY3QiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfb24iIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzFfcGFuIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3BoYXNlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3BvcyIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV9yYW5kIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MxX3JvdXRlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NlbWkiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc2xlbmQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzFfc2xvb3AiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc2xzdGFydCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMV9zb2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc3BhcnQiIHZhbHVlPSI2NC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NwcmVhZCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV9zcm9vdCIgdmFsdWU9IjYwLjAiLz48UEFSQU0gaWQ9Im9zYzFfc3NoaWZ0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NzaGltIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3NzdHJldGNoIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3N0aWx0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MxX3N4ZmFkZSIgdmFsdWU9IjAuMTAwMDAwMDAxNDkwMTE2MSIvPjxQQVJBTSBpZD0ib3NjMV90YWJsZSIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMV91bmlzb24iIHZhbHVlPSIxMS4wIi8+PFBBUkFNIGlkPSJvc2MxX3dhcnAiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzFfd2FycGFtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9ibGVuZCIgdmFsdWU9IjAuNzUiLz48UEFSQU0gaWQ9Im9zYzJfZGV0dW5lIiB2YWx1ZT0iMC4yNSIvPjxQQVJBTSBpZD0ib3NjMl9maW5lIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX2dkZW5zIiB2YWx1ZT0iMzAuMCIvPjxQQVJBTSBpZD0ib3NjMl9ncGl0Y2giIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfZ3JldiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9nc2NhbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9nc2l6ZSIgdmFsdWU9Ijg5Ljk5OTk5MjM3MDYwNTQ3Ii8+PFBBUkFNIGlkPSJvc2MyX2dzcHJheSIgdmFsdWU9IjAuMTAwMDAwMDAxNDkwMTE2MSIvPjxQQVJBTSBpZD0ib3NjMl9nc3JjIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MyX2xldmVsIiB2YWx1ZT0iMC43NSIvPjxQQVJBTSBpZD0ib3NjMl9tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX29jdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9wYW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfcGhhc2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfcG9zIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3JhbmQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzJfcm91dGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfc2VtaSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zbGVuZCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjMl9zbG9vcCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zbHN0YXJ0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MyX3NvZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zcGFydCIgdmFsdWU9IjY0LjAiLz48UEFSQU0gaWQ9Im9zYzJfc3ByZWFkIiB2YWx1ZT0iMC42OTk5OTk5ODgwNzkwNzEiLz48UEFSQU0gaWQ9Im9zYzJfc3Jvb3QiIHZhbHVlPSI2MC4wIi8+PFBBUkFNIGlkPSJvc2MyX3NzaGlmdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zc2hpbSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zc3RyZXRjaCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zdGlsdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjMl9zeGZhZGUiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9Im9zYzJfdGFibGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfdW5pc29uIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MyX3dhcnAiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzJfd2FycGFtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19ibGVuZCIgdmFsdWU9IjAuNzUiLz48UEFSQU0gaWQ9Im9zYzNfZGV0dW5lIiB2YWx1ZT0iMC4yNSIvPjxQQVJBTSBpZD0ib3NjM19maW5lIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX2dkZW5zIiB2YWx1ZT0iMzAuMCIvPjxQQVJBTSBpZD0ib3NjM19ncGl0Y2giIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfZ3JldiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19nc2NhbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19nc2l6ZSIgdmFsdWU9Ijg5Ljk5OTk5MjM3MDYwNTQ3Ii8+PFBBUkFNIGlkPSJvc2MzX2dzcHJheSIgdmFsdWU9IjAuMTAwMDAwMDAxNDkwMTE2MSIvPjxQQVJBTSBpZD0ib3NjM19nc3JjIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MzX2xldmVsIiB2YWx1ZT0iMC43NSIvPjxQQVJBTSBpZD0ib3NjM19tb2RlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX29jdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19vbiIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19wYW4iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfcGhhc2UiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfcG9zIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3JhbmQiIHZhbHVlPSIxLjAiLz48UEFSQU0gaWQ9Im9zYzNfcm91dGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfc2VtaSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zbGVuZCIgdmFsdWU9IjEuMCIvPjxQQVJBTSBpZD0ib3NjM19zbG9vcCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zbHN0YXJ0IiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJvc2MzX3NvZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zcGFydCIgdmFsdWU9IjY0LjAiLz48UEFSQU0gaWQ9Im9zYzNfc3ByZWFkIiB2YWx1ZT0iMC42OTk5OTk5ODgwNzkwNzEiLz48UEFSQU0gaWQ9Im9zYzNfc3Jvb3QiIHZhbHVlPSI2MC4wIi8+PFBBUkFNIGlkPSJvc2MzX3NzaGlmdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zc2hpbSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zc3RyZXRjaCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zdGlsdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ib3NjM19zeGZhZGUiIHZhbHVlPSIwLjEwMDAwMDAwMTQ5MDExNjEiLz48UEFSQU0gaWQ9Im9zYzNfdGFibGUiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfdW5pc29uIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJvc2MzX3dhcnAiIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9Im9zYzNfd2FycGFtdCIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0icGhhX2NlbnRlciIgdmFsdWU9IjgwMC4wIi8+PFBBUkFNIGlkPSJwaGFfZGVwdGgiIHZhbHVlPSIwLjY5OTk5OTk4ODA3OTA3MSIvPjxQQVJBTSBpZD0icGhhX2ZiIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJwaGFfbWl4IiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJwaGFfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9InBoYV9yYXRlIiB2YWx1ZT0iMC4yOTk5OTk5ODIxMTg2MDY2Ii8+PFBBUkFNIGlkPSJwb2x5cGhvbnkiIHZhbHVlPSI4LjAiLz48UEFSQU0gaWQ9InJldl9kYW1wIiB2YWx1ZT0iMC40MTQwNDEzNDAzNTExMDQ3Ii8+PFBBUkFNIGlkPSJyZXZfZGVjYXkiIHZhbHVlPSI4LjU0NTkxODQ2NDY2MDY0NSIvPjxQQVJBTSBpZD0icmV2X21peCIgdmFsdWU9IjAuMjg4OTYxNTU5NTM0MDcyOSIvPjxQQVJBTSBpZD0icmV2X29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJyZXZfcHJlZGVsYXkiIHZhbHVlPSIzMi4yMDAwMDA3NjI5Mzk0NSIvPjxQQVJBTSBpZD0icmV2X3NpemUiIHZhbHVlPSIwLjY0ODI4NTk4NDk5Mjk4MSIvPjxQQVJBTSBpZD0icmV2X3dpZHRoIiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJzdWJfbGV2ZWwiIHZhbHVlPSIwLjYwMDAwMDAyMzg0MTg1NzkiLz48UEFSQU0gaWQ9InN1Yl9vY3QiIHZhbHVlPSItMS4wIi8+PFBBUkFNIGlkPSJzdWJfb24iIHZhbHVlPSIwLjAiLz48UEFSQU0gaWQ9InN1Yl9yb3V0ZSIgdmFsdWU9IjAuMCIvPjxQQVJBTSBpZD0ic3ViX3NoYXBlIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJ0YXBlX2FnZSIgdmFsdWU9IjAuMzAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJ0YXBlX2ZsdXR0ZXIiIHZhbHVlPSIwLjIwMDAwMDAwMjk4MDIzMjIiLz48UEFSQU0gaWQ9InRhcGVfbWl4IiB2YWx1ZT0iMS4wIi8+PFBBUkFNIGlkPSJ0YXBlX29uIiB2YWx1ZT0iMC4wIi8+PFBBUkFNIGlkPSJ0YXBlX3NhdCIgdmFsdWU9IjAuMzAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJ0YXBlX3dvdyIgdmFsdWU9IjAuMzAwMDAwMDExOTIwOTI5Ii8+PFBBUkFNIGlkPSJ2ZWxfYW1wIiB2YWx1ZT0iMC41Ii8+PFBBUkFNIGlkPSJ2b2ljZV9tb2RlIiB2YWx1ZT0iMC4wIi8+PC9IQUxDWU9OPgAAAAAAAAAAAEpVQ0VQcml2YXRlRGF0YQABAUJ5cGFzcwABAQMAHQAAAAAAAABKVUNFUHJpdmF0ZURhdGE=",
+          "vendor": "Halcyon Audio"
+        },
+        "root": 60,
+        "solo": false,
+        "vol": 0.7936999797821045
+      }
+    ],
+    "clips": [
+      {
+        "fadeIn": 0.0,
+        "fadeOut": 0.0,
+        "gain": 0.0,
+        "id": 1060,
+        "kind": "pat",
+        "len": 4.0,
+        "muted": false,
+        "norm": false,
+        "offset": 0.0,
+        "pan": 0.0,
+        "ref": 1,
+        "rev": false,
+        "start": 0.0,
+        "track": 0
+      }
+    ],
+    "comps": [],
+    "inserts": [
+      {
+        "color": "#d5dae2",
+        "fx": [
+          {
+            "bypass": false,
+            "id": 900,
+            "mix": 1.0,
+            "params": {
+              "auto": 1.0,
+              "ceil": -1.0,
+              "gain": 0.0,
+              "link": 100.0,
+              "look": 3.0,
+              "out": 0.0,
+              "rel": 80.0
+            },
+            "preset": 0,
+            "type": "limit"
+          }
+        ],
+        "id": 0,
+        "muted": false,
+        "name": "Master",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.7936999797821045,
+        "width": 1.0
+      },
+      {
+        "color": "#4f8ef7",
+        "fx": [
+          {
+            "bands": [
+              {
+                "f": 30.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowcut"
+              },
+              {
+                "f": 20.56940043833793,
+                "g": -13.26,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "lowshelf"
+              },
+              {
+                "f": 71.18102533419606,
+                "g": 8.54,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 582.5201893351075,
+                "g": 5.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 3500.0,
+                "g": 0.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 2969.4282514477186,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.06,
+                "slope": 12,
+                "type": "highshelf"
+              },
+              {
+                "f": 18000.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highcut"
+              }
+            ],
+            "bypass": false,
+            "id": 1078,
+            "mix": 1.0,
+            "params": {
+              "out": 0.0
+            },
+            "preset": 0,
+            "type": "eq"
+          }
+        ],
+        "id": 1,
+        "muted": false,
+        "name": "Kick",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.6536999940872192,
+        "width": 1.0
+      },
+      {
+        "color": "#e0a44a",
+        "fx": [
+          {
+            "bypass": false,
+            "id": 1079,
+            "mix": 1.0,
+            "params": {
+              "auto": 1.0,
+              "drive": 76.99999999999994,
+              "highcut": 20000.0,
+              "hq": 0.0,
+              "lowcut": 10.0,
+              "mix": 100.0,
+              "out": 0.0,
+              "punish": 0.0,
+              "steep": 0.0,
+              "style": 0.0,
+              "thump": 0.0,
+              "tone": 0.0
+            },
+            "preset": 0,
+            "type": "sat"
+          },
+          {
+            "bands": [
+              {
+                "f": 30.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowcut"
+              },
+              {
+                "f": 124.2929049475047,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowshelf"
+              },
+              {
+                "f": 250.0,
+                "g": 0.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 945.4024542769309,
+                "g": 5.68,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 3500.0,
+                "g": 0.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 12000.70587465495,
+                "g": -14.43,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highshelf"
+              },
+              {
+                "f": 18000.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highcut"
+              }
+            ],
+            "bypass": false,
+            "id": 1080,
+            "mix": 1.0,
+            "params": {
+              "out": 0.0
+            },
+            "preset": 0,
+            "type": "eq"
+          }
+        ],
+        "id": 2,
+        "muted": false,
+        "name": "Clap",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.7416999936103821,
+        "width": 1.0
+      },
+      {
+        "color": "#7c8cf8",
+        "fx": [
+          {
+            "bands": [
+              {
+                "f": 30.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowcut"
+              },
+              {
+                "f": 71.89677515428997,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowshelf"
+              },
+              {
+                "f": 250.0,
+                "g": 0.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 1065.2000641516463,
+                "g": 13.12,
+                "on": true,
+                "place": "stereo",
+                "q": 1.13,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 13657.224652850135,
+                "g": 6.74,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 22000.0,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highshelf"
+              },
+              {
+                "f": 18000.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highcut"
+              }
+            ],
+            "bypass": false,
+            "id": 1081,
+            "mix": 1.0,
+            "params": {
+              "out": 0.0
+            },
+            "preset": 0,
+            "type": "eq"
+          }
+        ],
+        "id": 3,
+        "muted": false,
+        "name": "Hat",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.7336999773979187,
+        "width": 1.0
+      },
+      {
+        "color": "#47b8a8",
+        "fx": [
+          {
+            "bands": [
+              {
+                "f": 30.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowcut"
+              },
+              {
+                "f": 185.4287923545527,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowshelf"
+              },
+              {
+                "f": 250.0,
+                "g": 0.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 1000.0,
+                "g": 0.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 11142.254730328297,
+                "g": 3.28,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 22000.0,
+                "g": -27.35,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highshelf"
+              },
+              {
+                "f": 18000.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highcut"
+              }
+            ],
+            "bypass": false,
+            "id": 1082,
+            "mix": 1.0,
+            "params": {
+              "out": 0.0
+            },
+            "preset": 0,
+            "type": "eq"
+          }
+        ],
+        "id": 4,
+        "muted": false,
+        "name": "Snare",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.5256999731063843,
+        "width": 1.0
+      },
+      {
+        "color": "#5fbf8a",
+        "fx": [
+          {
+            "bands": [
+              {
+                "f": 30.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowcut"
+              },
+              {
+                "f": 16.43192842637484,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "lowshelf"
+              },
+              {
+                "f": 70.18889752673036,
+                "g": 6.53,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 424.7711990271181,
+                "g": 5.47,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 3500.0,
+                "g": 0.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 5097.554223548961,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highshelf"
+              },
+              {
+                "f": 18000.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highcut"
+              }
+            ],
+            "bypass": false,
+            "id": 1083,
+            "mix": 1.0,
+            "params": {
+              "out": 0.0
+            },
+            "preset": 0,
+            "type": "eq"
+          },
+          {
+            "bypass": false,
+            "id": 1084,
+            "mix": 1.0,
+            "params": {
+              "beats": 0.75,
+              "bits": 24.0,
+              "cutoff": 7000.0,
+              "diff": 0.0,
+              "dist": 1.0,
+              "dry": 100.0,
+              "dspread": 50.0,
+              "duck": 0.0,
+              "fb": 50.0,
+              "ftype": 1.0,
+              "input": 100.0,
+              "keep": 0.0,
+              "knee": 50.0,
+              "level": 0.0,
+              "mcut": 0.0,
+              "mix": 30.0,
+              "model": 2.0,
+              "mtime": 0.0,
+              "offset": 0.0,
+              "pan": -70.0,
+              "rate": 0.5,
+              "res": 0.0,
+              "smooth": 40.0,
+              "spread": 100.0,
+              "srate": 48000.0,
+              "sym": 0.0,
+              "sync": 0.0,
+              "time": 375.0,
+              "tone": 0.0
+            },
+            "preset": 2,
+            "type": "delay"
+          },
+          {
+            "bypass": false,
+            "id": 1085,
+            "mix": 1.0,
+            "params": {
+              "curve": 1.0,
+              "hi": 0.0,
+              "hold": 60.0,
+              "len": 1.0,
+              "lo": 100.0,
+              "mix": 80.0,
+              "slope": 0.0,
+              "split": 0.0,
+              "thr": -24.0,
+              "trig": 0.0,
+              "xover": 150.0
+            },
+            "preset": null,
+            "type": "pump"
+          }
+        ],
+        "id": 5,
+        "muted": false,
+        "name": "Insert 5",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.6496999859809875,
+        "width": 1.0
+      },
+      {
+        "color": "#d9678f",
+        "fx": [
+          {
+            "bands": [
+              {
+                "f": 30.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowcut"
+              },
+              {
+                "f": 123.42366233924602,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "lowshelf"
+              },
+              {
+                "f": 250.0,
+                "g": 0.0,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 2118.9772681878953,
+                "g": 5.23,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 10986.95293881962,
+                "g": 6.51,
+                "on": true,
+                "place": "stereo",
+                "q": 1.0,
+                "slope": 12,
+                "type": "peak"
+              },
+              {
+                "f": 22000.0,
+                "g": -30.0,
+                "on": true,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highshelf"
+              },
+              {
+                "f": 18000.0,
+                "g": 0.0,
+                "on": false,
+                "place": "stereo",
+                "q": 0.71,
+                "slope": 12,
+                "type": "highcut"
+              }
+            ],
+            "bypass": false,
+            "id": 1087,
+            "mix": 1.0,
+            "params": {
+              "out": 0.0
+            },
+            "preset": 0,
+            "type": "eq"
+          },
+          {
+            "bypass": false,
+            "id": 1088,
+            "mix": 1.0,
+            "params": {
+              "beats": 0.5,
+              "bits": 24.0,
+              "cutoff": 7000.0,
+              "diff": 0.0,
+              "dist": 1.0,
+              "dry": 100.0,
+              "dspread": 50.0,
+              "duck": 0.0,
+              "fb": 70.00000000000001,
+              "ftype": 1.0,
+              "input": 100.0,
+              "keep": 0.0,
+              "knee": 50.0,
+              "level": 0.0,
+              "mcut": 0.0,
+              "mix": 30.0,
+              "model": 2.0,
+              "mtime": 0.0,
+              "offset": 0.0,
+              "pan": -70.0,
+              "rate": 0.5,
+              "res": 0.0,
+              "smooth": 40.0,
+              "spread": 100.0,
+              "srate": 48000.0,
+              "sym": 0.0,
+              "sync": 0.0,
+              "time": 375.0,
+              "tone": 0.0
+            },
+            "preset": 1,
+            "type": "delay"
+          },
+          {
+            "bypass": false,
+            "id": 1089,
+            "mix": 1.0,
+            "params": {
+              "bass": 0.5,
+              "duck": 3.0,
+              "early": 50.0,
+              "hi": 7000.0,
+              "lo": 300.0,
+              "mix": 30.666666666666664,
+              "mod": 50.0,
+              "pre": 0.0,
+              "room": 100.0,
+              "size": 3.11410558444676,
+              "space": 3.0,
+              "tone": 100.0,
+              "width": 100.0
+            },
+            "preset": 6,
+            "type": "reverb"
+          },
+          {
+            "bypass": false,
+            "id": 1090,
+            "mix": 1.0,
+            "params": {
+              "curve": 1.0,
+              "hi": 0.0,
+              "hold": 60.0,
+              "len": 1.0,
+              "lo": 100.0,
+              "mix": 80.0,
+              "slope": 0.0,
+              "split": 0.0,
+              "thr": -24.0,
+              "trig": 0.0,
+              "xover": 150.0
+            },
+            "preset": null,
+            "type": "pump"
+          }
+        ],
+        "id": 6,
+        "muted": false,
+        "name": "Insert 6",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.8216999769210815,
+        "width": 1.0
+      },
+      {
+        "color": "#8b93a1",
+        "fx": [
+          {
+            "bypass": false,
+            "id": 1127,
+            "mix": 1.0,
+            "params": {
+              "beats": 1.0,
+              "bits": 24.0,
+              "cutoff": 6000.0,
+              "diff": 0.0,
+              "dist": 1.0,
+              "dry": 100.0,
+              "dspread": 50.0,
+              "duck": 0.0,
+              "fb": 50.00000000000001,
+              "ftype": 1.0,
+              "input": 100.0,
+              "keep": 0.0,
+              "knee": 50.0,
+              "level": 0.0,
+              "mcut": 0.0,
+              "mix": 22.0,
+              "model": 1.0,
+              "mtime": 0.0,
+              "offset": 0.0,
+              "pan": -60.0,
+              "rate": 0.5,
+              "res": 0.0,
+              "smooth": 40.0,
+              "spread": 100.0,
+              "srate": 48000.0,
+              "sym": 0.0,
+              "sync": 0.0,
+              "time": 375.0,
+              "tone": 0.0
+            },
+            "preset": 5,
+            "type": "delay"
+          },
+          {
+            "bypass": false,
+            "id": 1128,
+            "mix": 1.0,
+            "params": {
+              "bass": 0.5,
+              "duck": 0.0,
+              "early": 10.0,
+              "hi": 6000.0,
+              "lo": 250.0,
+              "mix": 35.0,
+              "mod": 100.0,
+              "pre": 80.0,
+              "room": 140.0,
+              "size": 9.999999999999993,
+              "space": 2.0,
+              "tone": 100.0,
+              "width": 100.0
+            },
+            "preset": 7,
+            "type": "reverb"
+          },
+          {
+            "bypass": false,
+            "id": 1129,
+            "mix": 1.0,
+            "params": {
+              "curve": 1.0,
+              "hi": 0.0,
+              "hold": 60.0,
+              "len": 1.0,
+              "lo": 100.0,
+              "mix": 80.0,
+              "slope": 0.0,
+              "split": 0.0,
+              "thr": -24.0,
+              "trig": 0.0,
+              "xover": 150.0
+            },
+            "preset": null,
+            "type": "pump"
+          }
+        ],
+        "id": 7,
+        "muted": false,
+        "name": "Insert 7",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.5097000002861023,
+        "width": 1.0
+      },
+      {
+        "color": "#8b93a1",
+        "fx": [],
+        "id": 8,
+        "muted": false,
+        "name": "Insert 8",
+        "pan": 0.0,
+        "solo": false,
+        "vol": 0.7936999797821045,
+        "width": 1.0
+      }
+    ],
+    "key": null,
+    "loop": null,
+    "nextId": 1130,
+    "notebook": {
+      "pages": []
+    },
+    "patterns": [
+      {
+        "color": "#4f8ef7",
+        "id": 1,
+        "len": 4.0,
+        "minLen": 4.0,
+        "name": "Pattern 1",
+        "notes": [
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 1.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 2.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 3.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 5.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 6.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 7.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 9.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 10.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 11.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 13.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 14.0,
+            "trig": false
+          },
+          {
+            "ch": 1076,
+            "len": 0.5,
+            "p": 48,
+            "step": 15.0,
+            "trig": false
+          },
+          {
+            "ch": 1077,
+            "len": 2.0,
+            "p": 72,
+            "step": 0.0,
+            "trig": false
+          },
+          {
+            "ch": 1077,
+            "len": 2.0,
+            "p": 74,
+            "step": 2.0,
+            "trig": false
+          },
+          {
+            "ch": 1077,
+            "len": 4.0,
+            "p": 77,
+            "step": 4.0,
+            "trig": false
+          },
+          {
+            "ch": 1116,
+            "len": 2.0,
+            "p": 60,
+            "step": 4.0,
+            "trig": false
+          },
+          {
+            "ch": 1116,
+            "len": 2.0,
+            "p": 60,
+            "step": 12.0,
+            "trig": false
+          },
+          {
+            "ch": 1117,
+            "len": 2.0,
+            "p": 60,
+            "step": 2.0,
+            "trig": false
+          },
+          {
+            "ch": 1117,
+            "len": 2.0,
+            "p": 60,
+            "step": 6.0,
+            "trig": false
+          },
+          {
+            "ch": 1117,
+            "len": 2.0,
+            "p": 60,
+            "step": 10.0,
+            "trig": false
+          },
+          {
+            "ch": 1117,
+            "len": 2.0,
+            "p": 60,
+            "step": 14.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 60,
+            "step": 0.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 60,
+            "step": 4.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 60,
+            "step": 8.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 60,
+            "step": 12.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 60,
+            "step": 2.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 60,
+            "step": 6.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 60,
+            "step": 10.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 60,
+            "step": 14.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 53,
+            "step": 1.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 53,
+            "step": 5.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 53,
+            "step": 9.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 53,
+            "step": 13.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 53,
+            "step": 3.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 53,
+            "step": 7.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 53,
+            "step": 11.0,
+            "trig": false
+          },
+          {
+            "ch": 1118,
+            "len": 1.0,
+            "p": 53,
+            "step": 15.0,
+            "trig": false
+          },
+          {
+            "ch": 1124,
+            "len": 2.0,
+            "p": 60,
+            "step": 4.0,
+            "trig": false
+          },
+          {
+            "ch": 1124,
+            "len": 2.0,
+            "p": 60,
+            "step": 12.0,
+            "trig": false
+          },
+          {
+            "ch": 1116,
+            "len": 2.0,
+            "p": 60,
+            "step": 0.0,
+            "trig": false
+          },
+          {
+            "ch": 1116,
+            "len": 2.0,
+            "p": 60,
+            "step": 8.0,
+            "trig": false
+          },
+          {
+            "ch": 1126,
+            "len": 16.0,
+            "p": 60,
+            "step": 0.0,
+            "trig": false
+          },
+          {
+            "ch": 1126,
+            "len": 16.0,
+            "p": 64,
+            "step": 0.0,
+            "trig": false,
+            "v": 0.8999999761581421
+          },
+          {
+            "ch": 1126,
+            "len": 16.0,
+            "p": 67,
+            "step": 0.0,
+            "trig": false,
+            "v": 0.8999999761581421
+          }
+        ]
+      }
+    ],
+    "scale": 1,
+    "sources": [
+      {
+        "ch": 2,
+        "color": "#e0a44a",
+        "dur": 0.9911337868480725,
+        "id": 1121,
+        "name": "clap",
+        "path": "clap.wav",
+        "peakDb": -1.0000008344650269,
+        "sr": 44100
+      },
+      {
+        "ch": 1,
+        "color": "#9a8cf0",
+        "dur": 0.8544444444444445,
+        "id": 1122,
+        "name": "open_hh",
+        "path": "open_hh.wav",
+        "peakDb": -2.000000238418579,
+        "sr": 44100
+      },
+      {
+        "ch": 2,
+        "color": "#d9678f",
+        "dur": 0.08614512471655329,
+        "id": 1123,
+        "name": "closed_hh",
+        "path": "closed_hh.wav",
+        "peakDb": -0.6270743608474731,
+        "sr": 44100
+      },
+      {
+        "ch": 1,
+        "color": "#7c8cf8",
+        "dur": 0.5848072562358276,
+        "id": 1125,
+        "name": "kick",
+        "path": "kick.wav",
+        "peakDb": -1.0000008344650269,
+        "sr": 44100
+      }
+    ],
+    "tracks": [
+      {
+        "arm": false,
+        "color": "#4f8ef7",
+        "h": 56.0,
+        "id": 1,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 1",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#e0a44a",
+        "h": 56.0,
+        "id": 2,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 2",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#7c8cf8",
+        "h": 56.0,
+        "id": 3,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 3",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#47b8a8",
+        "h": 56.0,
+        "id": 4,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 4",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#5fbf8a",
+        "h": 56.0,
+        "id": 5,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 5",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#d9678f",
+        "h": 56.0,
+        "id": 6,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 6",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 7,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 7",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 8,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 8",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 9,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 9",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 10,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 10",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 11,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 11",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 12,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 12",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 13,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 13",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 14,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 14",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 15,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 15",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 16,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 16",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 17,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 17",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 18,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 18",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 19,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 19",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 20,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 20",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 21,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 21",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 22,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 22",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 23,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 23",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 24,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 24",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 25,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 25",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 26,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 26",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 27,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 27",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 28,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 28",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 29,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 29",
+        "solo": false,
+        "vol": 0.7936999797821045
+      },
+      {
+        "arm": false,
+        "color": "#8b93a1",
+        "h": 56.0,
+        "id": 30,
+        "insert": 0,
+        "muted": false,
+        "name": "Track 30",
+        "solo": false,
+        "vol": 0.7936999797821045
+      }
+    ],
+    "version": 11
+  },
+  "version": 2
+}

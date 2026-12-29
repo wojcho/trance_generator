@@ -19,12 +19,14 @@ PROGRAM_SYNTH_BASS_1 = 38   # displayed as GM program 39
 PROGRAM_LEAD_1_SQUARE = 80  # displayed as GM program 81
 PROGRAM_PAD_1_NEW_AGE = 88  # displayed as GM program 89
 
-# Human-readable, one-based MIDI channel numbers, as requested.
+SAMPLE_UNCHANGED_PITCH = 60
+
+# Human-readable, one-based MIDI channel numbers, without usage of MIDI drum instruments.
 TRACKS = (
-    ("kick", 1, None, 36),
-    ("clap", 2, None, 39),
-    ("open_hh", 3, None, 46),
-    ("closed_hh", 4, None, 42),
+    ("kick", 1, None, SAMPLE_UNCHANGED_PITCH),
+    ("clap", 2, None, SAMPLE_UNCHANGED_PITCH),
+    ("open_hh", 3, None, SAMPLE_UNCHANGED_PITCH),
+    ("closed_hh", 4, None, SAMPLE_UNCHANGED_PITCH),
     ("bass", 5, PROGRAM_SYNTH_BASS_1, None),
     ("lead", 6, PROGRAM_LEAD_1_SQUARE, None),
     ("chords", 7, PROGRAM_PAD_1_NEW_AGE, None),

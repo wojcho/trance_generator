@@ -15,15 +15,15 @@
 
 | Track | MIDI channel | Program / note |
 |---|---:|---|
-| Kick | 1 | Drum note 36 |
-| Clap | 2 | Drum note 39 |
-| Open hi-hat | 3 | Drum note 46 |
-| Closed hi-hat | 4 | Drum note 42 |
+| Kick | 1 | 60 / C4 |
+| Clap | 2 | 60 / C4 |
+| Open hi-hat | 3 | 60 / C4 |
+| Closed hi-hat | 4 | 60 / C4 |
 | Bass | 5 | GM Synth Bass 1 (program 39, displayed numbering) |
 | Lead | 6 | GM Lead 1 / Square (program 81, displayed numbering) |
 | Chords | 7 | GM Pad 1 / New Age (program 89, displayed numbering) |
 
-Warning: In conventional General MIDI percussion setups, drums are usually sent all on channel 10.
+Warning: In conventional General MIDI percussion setups, drums are usually sent all on channel 10, and with different corresponding program/note numbers.
 
 ## Run tests
 
