@@ -22,6 +22,9 @@ class AbsolutePitch:
             raise TypeError("AbsolutePitch.value must be an integer")
         if not 0 <= self.value <= 127:
             raise ValueError("MIDI pitch must be in the range 0..127")
+    
+    def __str__(self) -> str:
+        return f"{self.value}M"
 
 
 @dataclass(frozen=True, order=True)
@@ -34,6 +37,9 @@ class RelativePitch:
         if isinstance(self.semitones, bool) or not isinstance(self.semitones, int):
             raise TypeError("RelativePitch.semitones must be an integer")
 
+    def __str__(self) -> str:
+        return f"{self.semitones:+d}s"
+
 
 @dataclass(frozen=True, order=True)
 class ScaledRelativePitch:
@@ -44,6 +50,9 @@ class ScaledRelativePitch:
     def __post_init__(self) -> None:
         if isinstance(self.degree, bool) or not isinstance(self.degree, int):
             raise TypeError("ScaledRelativePitch.degree must be an integer")
+    
+    def __str__(self) -> str:
+        return f"{self.degree:+d}sd"
 
 
 @dataclass(frozen=True, order=True)
@@ -57,6 +66,9 @@ class Duration:
             raise TypeError("Duration.units must be an integer")
         if self.units < 0:
             raise ValueError("Duration.units cannot be negative")
+    
+    def __str__(self) -> str:
+        return f"{self.units}/16"
 
 
 @dataclass(frozen=True)
@@ -67,11 +79,20 @@ class Hit:
     def __post_init__(self) -> None:
         if self.duration.units <= 0:
             raise ValueError("A hit must have a positive duration")
+    
+    def __str__(self) -> str:
+        return f"Hit({self.since_start.units}, {self.duration.units})"
 
 
 @dataclass(frozen=True)
 class Note(Hit):
     pitch: AbsolutePitch
+
+    def __str__(self) -> str:
+        return (
+            f"Note({self.pitch.value}, {self.since_start.units}, "
+            f"{self.duration.units})"
+        )
 
 
 @dataclass
@@ -84,6 +105,9 @@ class NotePattern:
         self.notes = list(self.notes)
         if not all(isinstance(note, Note) for note in self.notes):
             raise TypeError("NotePattern.notes must contain only Note objects")
+    
+    def __str__(self) -> str:
+        return f"NotePattern({self.notes})"
 
 
 @dataclass
@@ -107,6 +131,9 @@ class RhythmPattern:
             if start < previous_end:
                 raise ValueError("Hits in a RhythmPattern cannot overlap")
             previous_end = end
+    
+    def __str__(self) -> str:
+        return f"RhythmPattern({len(self.hits)} hits)"
 
 
 @dataclass(frozen=True)
@@ -138,7 +165,14 @@ class Scale:
         octave, index = divmod(degree.degree, size)
         semitones = 12 * octave + self.intervals_from_root[index].semitones
         result = self.root.value + semitones
+        if (result < 0 or result > 127):
+            print(f"Warning, pitch out of range: {result}")
+        result = max(0, min(127, result))
         return AbsolutePitch(result)
+    
+    def __str__(self) -> str:
+        intervals = ", ".join(str(interval.semitones) for interval in self.intervals_from_root)
+        return f"Scale({self.root.value}, [{intervals}])"
 
 
 @dataclass
@@ -152,6 +186,13 @@ class PitchContour:
             raise ValueError("PitchContour sampling_interval must be positive")
         if not all(isinstance(value, ScaledRelativePitch) for value in self.values):
             raise TypeError("PitchContour.values must contain ScaledRelativePitch objects")
+    
+    def __str__(self) -> str:
+        values = ", ".join(str(value.degree) for value in self.values)
+        return (
+            f"PitchContour([{values}], "
+            f"{self.sampling_interval.units})"
+        )
 
 
 @dataclass
@@ -160,6 +201,15 @@ class PreComposition:
     pitch_contour: PitchContour
     initial_lead_bar: RhythmPattern
     initial_bass_bar: RhythmPattern
+
+    def __str__(self) -> str:
+        return (
+            "PreComposition("
+            f"{self.scale}, "
+            f"{self.pitch_contour}, "
+            f"{self.initial_lead_bar}, "
+            f"{self.initial_bass_bar})"
+        )
 
 
 @dataclass
@@ -191,3 +241,11 @@ class Composition:
                         f"{name} event at {event.since_start.units} with "
                         f"duration {event.duration.units} exceeds the 8-bar form"
                     )
+    
+    def __str__(self) -> str:
+        return (
+            "Composition("
+            f"{self.chords}, {self.lead}, {self.bass}, "
+            f"{self.kick}, {self.clap}, "
+            f"{self.closed_hh}, {self.open_hh})"
+        )
