@@ -1,4 +1,4 @@
-from .domain import RhythmPattern, Hit, Duration, AbsolutePitch, Note, NotePattern, Composition, BARS, SIXTEENTHS_PER_BAR
+from .domain import RhythmPattern, Hit, Duration, AbsolutePitch, Note, NotePattern, Composition, ScaledRelativePitch, BARS, SIXTEENTHS_PER_BAR
 
 def generate_drums() -> tuple[
     RhythmPattern,
@@ -33,12 +33,22 @@ def generate_drums() -> tuple[
 def resolve_contour(
     scale: Scale,
     contour: PitchContour,
+    initial_degree: int = 0,
 ) -> list[AbsolutePitch]:
 
-    return [
-        scale.pitch_for_degree(degree)
-        for degree in contour.values
-    ]
+    pitches: list[AbsolutePitch] = []
+    current_degree = initial_degree
+
+    for movement in contour.values:
+        current_degree += movement.degree
+
+        pitches.append(
+            scale.pitch_for_degree(
+                ScaledRelativePitch(current_degree)
+            )
+        )
+
+    return pitches
 
 
 def contour_pitch_at(
