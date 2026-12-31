@@ -1,0 +1,6 @@
+midi_errors.csv
+pitch_contours.jsonl
+track_classification.csv
+scale_statistics.csv
+lead_rhythm_contents.jsonl
+messy_dataset/

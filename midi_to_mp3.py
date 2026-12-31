@@ -2,13 +2,14 @@ import json
 import shutil
 import subprocess
 from pathlib import Path
+from src.helpers.project_root import PROJECT_ROOT
 
 
 # --------------------------------------------------
 # Configuration
 # --------------------------------------------------
 
-MEDIA_DIR = Path("./media").resolve()
+MEDIA_DIR = (PROJECT_ROOT / "media").resolve()
 
 TEMPLATE = MEDIA_DIR / "template.synkopa"
 MIDI = MEDIA_DIR / "output.mid"
